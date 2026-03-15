@@ -1,0 +1,5 @@
+{
+  "name": "Atomy Clinical Matcher",
+  "description": "AI app that suggests Atomy products based on prescription or symptoms.",
+  "requestFramePermissions": []
+}
